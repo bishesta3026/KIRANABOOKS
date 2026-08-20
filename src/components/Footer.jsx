@@ -1,3 +1,6 @@
+
+import Wishlist from"./pages/Wishlist";
+import MYListings from"./pages/MyListings";
 function Footer() {
   return (
     <footer className="footer">

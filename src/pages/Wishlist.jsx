@@ -47,7 +47,35 @@ function Wishlist() {
           </div>
 
         )}
+        <section className="features">
 
+          <div>
+            <span></span>
+            <h3>Your Next Chapter</h3>
+            <p>
+              Find your next favorite story here.
+            </p>
+          </div>
+
+          <div>
+            <span></span>
+            <h3>A Shelf of Dream</h3>
+            <p>
+              Fill it with books you love.
+            </p>
+          </div>
+
+          <div>
+            <span></span>
+            <h3>Read What You Love</h3>
+            <p>
+              Keep your favorite stories close
+            </p>
+          </div>
+
+        </section>
+
+      
       </div>
     </>
   );
